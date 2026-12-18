@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameStore - Tienda de Videojuegos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top navbar-custom">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4 logo-glow" href="#">
+                <i class="bi bi-controller me-2"></i>Game<span class="text-cyan">Store</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarGameStore" aria-controls="navbarGameStore" aria-expanded="false" aria-label="Menú de navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarGameStore">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Géneros
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="#catalogo">Aventura y Plataformas</a></li>
+                            <li><a class="dropdown-item" href="#catalogo">RPG / Mundo Abierto</a></li>
+                            <li><a class="dropdown-item" href="#catalogo">Clásicos Retro</a></li>
+                            <li><a class="dropdown-item" href="#catalogo">Acción</a></li>
+                            <li><a class="dropdown-item" href="#catalogo">Multijugador</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Plataformas
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="#catalogo">Nintendo 64</a></li>
+                            <li><a class="dropdown-item" href="#catalogo">Steam (PC)</a></li>
+                            <li><a class="dropdown-item" href="#catalogo">PlayStation</a></li>
+                            <li><a class="dropdown-item" href="#catalogo">Xbox</a></li>
+                            <li><a class="dropdown-item" href="#catalogo">Colecciones Remaster</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Nosotros
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="#footer">Quiénes Somos</a></li>
+                            <li><a class="dropdown-item" href="#footer">Preguntas Frecuentes</a></li>
+                            <li><a class="dropdown-item" href="#footer">Soporte Técnico</a></li>
+                            <li><a class="dropdown-item" href="#footer">Garantía Retro y Digital</a></li>
+                            <li><a class="dropdown-item" href="#footer">Contacto</a></li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <div class="d-flex align-items-center ms-lg-3 mt-2 mt-lg-0">
+                    <span class="badge bg-magenta rounded-pill fs-6 px-3 py-2" id="cart-badge">
+                        <i class="bi bi-cart3 me-1"></i> <span id="cart-count">0</span> | $<span id="cart-total">0.00</span>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== CAROUSEL (5 JUEGOS FAMOSOS) ==================== -->
+    <header id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Zelda Ocarina of Time"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Crash Bandicoot"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Super Mario 64"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3" aria-label="Elden Ring"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="4" aria-label="Red Dead Redemption 2"></button>
+        </div>
+
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="img/zelda-oot.jpg" data-cover-title="ZELDA: OCARINA OF TIME" data-cover-tag="NINTENDO 64" data-cover-accent="#00f0ff" class="d-block w-100 carousel-img game-cover" alt="The Legend of Zelda: Ocarina of Time">
+                <div class="carousel-overlay"></div>
+                <div class="carousel-caption d-md-block animate-caption">
+                    <span class="badge bg-cyan text-dark mb-2 px-3 py-1">Nintendo 64 • Aventura</span>
+                    <h1 class="display-4 fw-bold">The Legend of Zelda: Ocarina of Time</h1>
+                    <p class="lead mx-auto caption-text">Viaja entre el pasado y el futuro con la Ocarina del Tiempo, resuelve templos legendarios y detiene a Ganondorf en Hyrule.</p>
+                    <a href="#catalogo" class="btn btn-neon btn-lg mt-2">Ver en catálogo</a>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="img/crashbandicootportada.jpeg" data-cover-title="CRASH BANDICOOT N. SANE" data-cover-tag="CRASH / STEAM" data-cover-accent="#ff007f" class="d-block w-100 carousel-img game-cover" alt="Crash Bandicoot N. Sane Trilogy">
+                <div class="carousel-overlay"></div>
+                <div class="carousel-caption d-md-block animate-caption">
+                    <span class="badge bg-magenta mb-2 px-3 py-1">Crash Bandicoot • Plataformas</span>
+                    <h1 class="display-4 fw-bold">Crash Bandicoot N. Sane Trilogy</h1>
+                    <p class="lead mx-auto caption-text">Gira, salta y rompe cajas en los tres clásicos remasterizados de Crash con gráficos renovados y el humor de siempre.</p>
+                    <a href="#catalogo" class="btn btn-neon btn-lg mt-2">Comprar trilogía</a>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="img/mario-64.jpg" data-cover-title="SUPER MARIO 64" data-cover-tag="NINTENDO 64" data-cover-accent="#ffd43b" class="d-block w-100 carousel-img game-cover" alt="Super Mario 64">
+                <div class="carousel-overlay"></div>
+                <div class="carousel-caption d-md-block animate-caption">
+                    <span class="badge bg-warning text-dark mb-2 px-3 py-1">Nintendo 64 • Clásico 3D</span>
+                    <h1 class="display-4 fw-bold">Super Mario 64</h1>
+                    <p class="lead mx-auto caption-text">Entra en los cuadros mágicos del castillo de Peach y recolecta 120 estrellas en el juego que definió las plataformas en 3D.</p>
+                    <a href="#catalogo" class="btn btn-neon btn-lg mt-2">Ver en catálogo</a>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="img/eldenringportada.jpg" data-cover-title="ELDEN RING" data-cover-tag="STEAM PC" data-cover-accent="#8b2cff" class="d-block w-100 carousel-img game-cover" alt="Elden Ring">
+                <div class="carousel-overlay"></div>
+                <div class="carousel-caption d-md-block animate-caption">
+                    <span class="badge bg-purple mb-2 px-3 py-1">Steam • RPG de Acción</span>
+                    <h1 class="display-4 fw-bold">Elden Ring</h1>
+                    <p class="lead mx-auto caption-text">Explora las Tierras Intermedias sin límites, combina hechizos y armas y enfrenta jefes colosales.</p>
+                    <a href="#catalogo" class="btn btn-neon btn-lg mt-2">Explorar oferta</a>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="img/reddeadredemption2portada.jpg" data-cover-title="RED DEAD REDEMPTION 2" data-cover-tag="STEAM PC" data-cover-accent="#ff595e" class="d-block w-100 carousel-img game-cover" alt="Red Dead Redemption 2">
+                <div class="carousel-overlay"></div>
+                <div class="carousel-caption d-md-block animate-caption">
+                    <span class="badge bg-danger mb-2 px-3 py-1">Steam • Western</span>
+                    <h1 class="display-4 fw-bold">Red Dead Redemption 2</h1>
+                    <p class="lead mx-auto caption-text">Vive la historia de Arthur Morgan y la banda de Van der Linde en el ocaso del Salvaje Oeste.</p>
+                    <a href="#catalogo" class="btn btn-neon btn-lg mt-2">Descubrir más</a>
+                </div>
+            </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+        </button>
+    </header>
+
+    <!-- ==================== CATÁLOGO (6 TARJETAS CON HOVER GIF) ==================== -->
+    <main id="catalogo" class="container my-5 py-3">
+        <div class="text-center mb-5">
+            <h2 class="display-5 fw-bold section-title">Catálogo <span class="text-cyan">Retro y Steam</span></h2>
+            <p class="text-light-muted">Clásicos de Nintendo 64, Crash Bandicoot y éxitos de Steam en un solo lugar.</p>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            <!-- 1. Zelda Ocarina of Time -->
+            <div class="col">
+                <div class="card game-card h-100">
+                    <div class="card-media">
+                        <img src="img/zelda-oot.jpg" data-cover-title="ZELDA: OCARINA OF TIME" data-cover-tag="NINTENDO 64" data-cover-accent="#00f0ff" class="card-img-top img-static game-cover" alt="Portada The Legend of Zelda: Ocarina of Time">
+                        <img src="img/zelda-oot.gif" class="card-img-top img-gif" alt="GIF The Legend of Zelda: Ocarina of Time">
+                        <span class="gif-badge"><i class="bi bi-play-circle-fill me-1"></i>GIF</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <div class="mb-2">
+                            <span class="badge bg-cyan text-dark">Nintendo 64</span>
+                            <span class="badge bg-purple">Aventura</span>
+                        </div>
+                        <h5 class="card-title fw-bold">The Legend of Zelda: Ocarina of Time</h5>
+                        <p class="card-text text-light-muted">Aventura épica con mazmorras, puzles musicales y combates memorables.</p>
+                        <div class="mt-auto pt-3 d-flex justify-content-between align-items-center border-top border-secondary">
+                            <span class="fs-4 fw-bold text-cyan">$44.99</span>
+                            <button class="btn btn-buy" data-nombre="Zelda: Ocarina of Time (N64)" data-precio="44.99">
+                                <i class="bi bi-cart-plus me-1"></i>Comprar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Super Mario 64 -->
+            <div class="col">
+                <div class="card game-card h-100">
+                    <div class="card-media">
+                        <img src="img/mario-64.jpg" data-cover-title="SUPER MARIO 64" data-cover-tag="NINTENDO 64" data-cover-accent="#ffd43b" class="card-img-top img-static game-cover" alt="Portada Super Mario 64">
+                        <img src="img/mario-64.gif" class="card-img-top img-gif" alt="GIF Super Mario 64">
+                        <span class="gif-badge"><i class="bi bi-play-circle-fill me-1"></i>GIF</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <div class="mb-2">
+                            <span class="badge bg-warning text-dark">Nintendo 64</span>
+                            <span class="badge bg-primary">Plataformas</span>
+                        </div>
+                        <h5 class="card-title fw-bold">Super Mario 64</h5>
+                        <p class="card-text text-light-muted">Salta, corre y reúne estrellas en el castillo más famoso de Nintendo.</p>
+                        <div class="mt-auto pt-3 d-flex justify-content-between align-items-center border-top border-secondary">
+                            <span class="fs-4 fw-bold text-cyan">$39.99</span>
+                            <button class="btn btn-buy" data-nombre="Super Mario 64 (N64)" data-precio="39.99">
+                                <i class="bi bi-cart-plus me-1"></i>Comprar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Crash Bandicoot N. Sane Trilogy -->
+            <div class="col">
+                <div class="card game-card h-100">
+                    <div class="card-media">
+                        <img src="img/crashbandicootportada.jpeg" data-cover-title="CRASH BANDICOOT N. SANE" data-cover-tag="CRASH / STEAM" data-cover-accent="#ff007f" class="card-img-top img-static game-cover" alt="Portada Crash Bandicoot N. Sane Trilogy">
+                        <img src="img/crashbailando.gif" class="card-img-top img-gif" alt="GIF Crash Bandicoot N. Sane Trilogy">
+                        <span class="gif-badge"><i class="bi bi-play-circle-fill me-1"></i>GIF</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <div class="mb-2">
+                            <span class="badge bg-magenta">Crash Bandicoot</span>
+                            <span class="badge bg-info text-dark">Steam</span>
+                        </div>
+                        <h5 class="card-title fw-bold">Crash Bandicoot N. Sane Trilogy</h5>
+                        <p class="card-text text-light-muted">Los tres juegos originales de Crash remasterizados con contrarrelojes exigentes.</p>
+                        <div class="mt-auto pt-3 d-flex justify-content-between align-items-center border-top border-secondary">
+                            <span class="fs-4 fw-bold text-cyan">$24.99</span>
+                            <button class="btn btn-buy" data-nombre="Crash Bandicoot N. Sane Trilogy" data-precio="24.99">
+                                <i class="bi bi-cart-plus me-1"></i>Comprar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Elden Ring -->
+            <div class="col">
+                <div class="card game-card h-100">
+                    <div class="card-media">
+                        <img src="img/eldenringportada.jpg" data-cover-title="ELDEN RING" data-cover-tag="STEAM PC" data-cover-accent="#8b2cff" class="card-img-top img-static game-cover" alt="Portada Elden Ring">
+                        <img src="img/elden-ring.gif" class="card-img-top img-gif" alt="GIF Elden Ring">
+                        <span class="gif-badge"><i class="bi bi-play-circle-fill me-1"></i>GIF</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <div class="mb-2">
+                            <span class="badge bg-info text-dark">Steam</span>
+                            <span class="badge bg-purple">RPG</span>
+                        </div>
+                        <h5 class="card-title fw-bold">Elden Ring</h5>
+                        <p class="card-text text-light-muted">Mundo abierto oscuro con decenas de jefes, builds y exploración libre.</p>
+                        <div class="mt-auto pt-3 d-flex justify-content-between align-items-center border-top border-secondary">
+                            <span class="fs-4 fw-bold text-cyan">$59.99</span>
+                            <button class="btn btn-buy" data-nombre="Elden Ring (Steam)" data-precio="59.99">
+                                <i class="bi bi-cart-plus me-1"></i>Comprar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Red Dead Redemption 2 -->
+            <div class="col">
+                <div class="card game-card h-100">
+                    <div class="card-media">
+                        <img src="img/reddeadredemption2portada.jpg" data-cover-title="RED DEAD REDEMPTION 2" data-cover-tag="STEAM PC" data-cover-accent="#ff595e" class="card-img-top img-static game-cover" alt="Portada Red Dead Redemption 2">
+                        <img src="img/rdr2.gif" class="card-img-top img-gif" alt="GIF Red Dead Redemption 2">
+                        <span class="gif-badge"><i class="bi bi-play-circle-fill me-1"></i>GIF</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <div class="mb-2">
+                            <span class="badge bg-info text-dark">Steam</span>
+                            <span class="badge bg-danger">Western</span>
+                        </div>
+                        <h5 class="card-title fw-bold">Red Dead Redemption 2</h5>
+                        <p class="card-text text-light-muted">Narrativa profunda, caza, duelos y un mundo vivo en el Salvaje Oeste.</p>
+                        <div class="mt-auto pt-3 d-flex justify-content-between align-items-center border-top border-secondary">
+                            <span class="fs-4 fw-bold text-cyan">$39.99</span>
+                            <button class="btn btn-buy" data-nombre="Red Dead Redemption 2 (Steam)" data-precio="39.99">
+                                <i class="bi bi-cart-plus me-1"></i>Comprar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. Grand Theft Auto V -->
+            <div class="col">
+                <div class="card game-card h-100">
+                    <div class="card-media">
+                        <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg" data-cover-title="GRAND THEFT AUTO V" data-cover-tag="STEAM PC" data-cover-accent="#06d6a0" class="card-img-top img-static game-cover" alt="Portada Grand Theft Auto V">
+                        <img src="img/gta-v.gif" class="card-img-top img-gif" alt="GIF Grand Theft Auto V">
+                        <span class="gif-badge"><i class="bi bi-play-circle-fill me-1"></i>GIF</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <div class="mb-2">
+                            <span class="badge bg-info text-dark">Steam</span>
+                            <span class="badge bg-success">Acción</span>
+                        </div>
+                        <h5 class="card-title fw-bold">Grand Theft Auto V</h5>
+                        <p class="card-text text-light-muted">Campaña de tres protagonistas y acceso a Los Santos en modo online.</p>
+                        <div class="mt-auto pt-3 d-flex justify-content-between align-items-center border-top border-secondary">
+                            <span class="fs-4 fw-bold text-cyan">$29.99</span>
+                            <button class="btn btn-buy" data-nombre="Grand Theft Auto V (Steam)" data-precio="29.99">
+                                <i class="bi bi-cart-plus me-1"></i>Comprar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ==================== FOOTER (3 COLUMNAS) ==================== -->
+    <footer id="footer" class="footer-custom text-light pt-5 pb-4 mt-5">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-md-4">
+                    <h5 class="fw-bold text-cyan mb-3"><i class="bi bi-controller me-2"></i>GameStore</h5>
+                    <p class="text-light-muted mb-2"><i class="bi bi-geo-alt-fill text-magenta me-2"></i>Av. Principal #1234, Santa Cruz, Bolivia</p>
+                    <p class="text-light-muted mb-2"><i class="bi bi-telephone-fill text-magenta me-2"></i>+591 700-12345</p>
+                    <p class="text-light-muted mb-0"><i class="bi bi-envelope-fill text-magenta me-2"></i>contacto@gamestore.bo</p>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="fw-bold text-cyan mb-3">Enlaces Rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="footer-link"><i class="bi bi-chevron-right me-1"></i>Inicio</a></li>
+                        <li class="mb-2"><a href="#catalogo" class="footer-link"><i class="bi bi-chevron-right me-1"></i>Catálogo</a></li>
+                        <li class="mb-2"><a href="#heroCarousel" class="footer-link"><i class="bi bi-chevron-right me-1"></i>Destacados</a></li>
+                        <li class="mb-2"><a href="#footer" class="footer-link"><i class="bi bi-chevron-right me-1"></i>Soporte</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="fw-bold text-cyan mb-3">Síguenos</h5>
+                    <p class="text-light-muted">Comunidad de Nintendo 64, Crash y PC Gaming.</p>
+                    <div class="d-flex gap-3 mt-3">
+                        <a href="#" class="social-icon" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-icon" aria-label="Discord"><i class="bi bi-discord"></i></a>
+                        <a href="#" class="social-icon" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-secondary my-4">
+            <div class="text-center text-light-muted small">
+                &copy; 2026 <strong>GameStore</strong>. Proyecto Diseño WEB I
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
